@@ -235,6 +235,10 @@
             "fertigkeitswert": 12
         },
         {
+            "name": "Orientierung",
+            "fertigkeitswert": 1
+        },
+        {
             "name": "Paralysis",
             "fertigkeitswert": 14
         },

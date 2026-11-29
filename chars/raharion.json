@@ -194,6 +194,10 @@
         {
             "name": "Willenskraft",
             "fertigkeitswert": 6
+        },
+        {
+            "name": "Malen & Zeichnen",
+            "fertigkeitswert": 4
         }
     ],
     "zauber": [
@@ -325,6 +329,15 @@
         },
         {
             "name": "Zauberweber"
+        },
+        {
+            "name": "Kartographie"
+        },
+        {
+            "name": "Verteidigungshaltung"
+        },
+        {
+            "name": "Präziser Stich I"
         }
     ],
     "waffen": [
